@@ -1,42 +1,32 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/*
+  Reemplaza todo el contenido de tu 'src/App.css' con esto.
+*/
+
+/*
+  Esto hace que el scroll sea suave al hacer clic en los
+  links del Navbar.
+*/
+html {
+  scroll-behavior: smooth;
+  /* Espacio para que el Navbar fijo no tape los títulos */
+  scroll-padding-top: 70px; 
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/*
+  Efecto de "hover" sutil para las tarjetas de servicio.
+  Se agranda un poco.
+*/
+.transform-hover {
+  transition: transform 0.3s ease-in-out;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.transform-hover:hover {
+  transform: scale(1.03);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
+/*
+  Transición suave para el cambio de tema.
+*/
+body, .bg-body, .bg-body-tertiary, .card {
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
