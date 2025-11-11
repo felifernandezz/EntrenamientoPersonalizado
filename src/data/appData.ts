@@ -2,7 +2,7 @@ import { Trophy, Speedometer2, Hammer } from 'react-bootstrap-icons';
 // Importamos nuestros tipos
 import type { Service, Testimonial } from '../types/AppTypes';
 
-export const WHATSAPP_NUMBER = '+54 9 291 444-2173'; 
+export const WHATSAPP_NUMBER = '5492914442173'; 
 
 // Función helper para crear los links de WhatsApp
 const createWhatsAppLink = (message: string) => {

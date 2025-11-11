@@ -5,9 +5,7 @@ import { WHATSAPP_NUMBER } from '../data/appData';
 
 export function Contact() {
 
-    // Link de WhatsApp genérico (sin mensaje pre-cargado)
-    // Usa el mismo número que definiste en appData.ts
-    const genericWhatsAppLink = WHATSAPP_NUMBER // TODO: Reemplaza este número
+    const genericWhatsAppLink = `https://wa.me/${WHATSAPP_NUMBER}`;
 
     return (
         <section id="contacto" className="py-5 text-center bg-body-tertiary">
